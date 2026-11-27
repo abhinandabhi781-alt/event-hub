@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>EventHub - My Registrations</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <header class="navbar">
+        <h2>EventHub</h2>
+        <nav>
+            <a href="index.html">Home</a>
+            <a href="events.html">Events</a>
+            <a href="registrations.html">My Registrations</a>
+        </nav>
+    </header>
+
+    <main class="container">
+        <h1>My Registrations</h1>
+        <p>Your registration details are shown below.</p>
+
+        <div class="table-area">
+            <table>
+                <thead>
+                    <tr>
+                        <th>Registration ID</th>
+                        <th>Participant</th>
+                        <th>Email</th>
+                        <th>Selected Event</th>
+                        <th>Date</th>
+                        <th>Status</th>
+                        <th>Action</th>
+                    </tr>
+                </thead>
+                <tbody id="registrationTable"></tbody>
+            </table>
+        </div>
+
+        <h2 class="dashboard-title">Dashboard Statistics</h2>
+        <div class="stats">
+            <div class="stat-card"><h3 id="totalEvents">0</h3><p>Total Events</p></div>
+            <div class="stat-card"><h3 id="totalRegistrations">0</h3><p>Registrations</p></div>
+            <div class="stat-card"><h3 id="technicalEvents">0</h3><p>Technical Events</p></div>
+            <div class="stat-card"><h3 id="culturalEvents">0</h3><p>Cultural Events</p></div>
+            <div class="stat-card"><h3 id="cancelledRegistrations">0</h3><p>Cancelled</p></div>
+        </div>
+        <p id="pageMessage" class="message"></p>
+    </main>
+
+    <footer><p>EventHub | Contact: eventhub@example.com</p></footer>
+
+    <script src="js/events.js"></script>
+    <script src="js/registration.js"></script>
+    <script src="js/dashboard.js"></script>
+</body>
+</html>

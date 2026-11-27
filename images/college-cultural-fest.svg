@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360" role="img" aria-labelledby="title">
+  <title id="title">College Cultural Fest</title>
+  <defs>
+    <linearGradient id="bg" x2="0" y2="1">
+      <stop stop-color="#312e81"/>
+      <stop offset="1" stop-color="#7c2d92"/>
+    </linearGradient>
+  </defs>
+  <rect width="640" height="360" rx="24" fill="url(#bg)"/>
+  <circle cx="100" cy="74" r="4" fill="#fef08a"/><circle cx="534" cy="69" r="5" fill="#fef08a"/>
+  <circle cx="492" cy="118" r="3" fill="#fff"/><circle cx="147" cy="127" r="4" fill="#fff"/>
+  <path d="M102 142 184 71l82 71v135H102z" fill="#db2777"/>
+  <path d="M374 142 456 71l82 71v135H374z" fill="#c026d3"/>
+  <rect x="184" y="123" width="272" height="154" fill="#f472b6"/>
+  <path d="M184 123h272l-31 32H215z" fill="#fbcfe8"/>
+  <rect x="282" y="181" width="78" height="96" rx="8" fill="#312e81"/>
+  <circle cx="253" cy="188" r="17" fill="#fde68a"/>
+  <path d="M237 254c2-29 6-43 16-43s14 14 16 43zm137-66a17 17 0 1 0 0 .1z" fill="#fde68a"/>
+  <path d="M354 254c2-29 6-43 16-43s14 14 16 43z" fill="#fde68a"/>
+  <path d="M63 300h514" stroke="#f0abfc" stroke-width="8" stroke-linecap="round"/>
+  <path d="m320 38 8 17 19 2-14 13 4 19-17-10-17 10 4-19-14-13 19-2z" fill="#fde68a"/>
+</svg>
